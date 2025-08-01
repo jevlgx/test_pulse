@@ -1,0 +1,88 @@
+# PyCharm
+../.idea/
+*.iml
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python/
+build/
+develop-eggs/
+dist/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.attr
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+.pytest_cache/
+htmlcov/
+.nox/
+.ipynb_checkpoints
+.mypy_cache/
+.pytype/
+cython_debug/
+
+# Environnements virtuels
+.venv/
+venv/
+env/
+/bin/activate
+/bin/activate.csh
+/bin/activate.fish
+/bin/pip
+/bin/pip*
+/bin/python
+/bin/python*
+/bin/easy_install
+/bin/easy_install*
+# Conda environments (if you use Anaconda/Miniconda)
+.conda/
+.condarc
+envs/
+*.egg
+
+# Database (si vous utilisez des fichiers locaux comme SQLite)
+*.db
+*.sqlite3
+
+# Logs
+*.log
+
+# Fichiers de données sensibles (à ne jamais versionner)
+# Si vous avez des clés API, mots de passe, etc. dans un fichier local
+# Ajoutez ici le nom de ce fichier. Ex:
+# config.ini
+# .env
+
+# Fichiers spécifiques au système d'exploitation
+.DS_Store
+.Trash/
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Fichiers de compilation (si vous avez du C/C++ ou Rust avec des bindings Python)
+*.so
+*.dylib
+*.dll
+
+# Jupter Notebooks (si vous les utilisez et ne voulez pas versionner leurs sorties)
+.ipynb_checkpoints
+# Pour ignorer uniquement les sorties des notebooks, mais garder la structure:
+# *.ipynb
+# !*.ipynb_checkpoints/ # pour ne pas ignorer les checkpoints eux-mêmes
